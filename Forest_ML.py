@@ -27,6 +27,8 @@ OUT = DIR / "output"
 SND = 42
 SPL = 5
 ITR = 8
+EDA = True
+MOD = True
 
 
 PUB = {
