@@ -1,0 +1,6 @@
+model,family,train_accuracy,cv_accuracy,cv_std,fit_time_s,best_params
+baseline_majority_class,Baseline,,0.14285714285714285,0.0,0.0,{}
+logistic_regression,Linear model,0.7147982804232804,0.7084656084656086,0.007860638240556116,20.92900323867798,"{""clf__C"": 100}"
+extra_trees,Trees / ensembles (bagging),1.0,0.9047619047619048,0.0037001589234654103,271.79033398628235,"{""n_estimators"": 500, ""min_samples_leaf"": 1, ""max_features"": 0.3}"
+knn,Instance-based (k-NN),1.0,0.8666005291005291,0.0034531157360334825,242.42426371574402,"{""clf__weights"": ""uniform"", ""clf__p"": 1, ""clf__n_neighbors"": 1}"
+hist_gradient_boosting,Boosting (extra attempt),0.9879298941798942,0.8828042328042327,0.0030061688299903343,598.4991252422333,"{""max_leaf_nodes"": 63, ""max_iter"": 200, ""learning_rate"": 0.05, ""l2_regularization"": 0.0}"

@@ -1,0 +1,13 @@
+                   precision    recall  f1-score   support
+
+       Spruce/Fir     0.8024    0.7764    0.7892      2160
+   Lodgepole Pine     0.7915    0.7102    0.7487      2160
+   Ponderosa Pine     0.8849    0.8718    0.8783      2160
+Cottonwood/Willow     0.9505    0.9773    0.9637      2160
+            Aspen     0.9095    0.9579    0.9330      2160
+      Douglas-fir     0.8781    0.9037    0.8907      2160
+        Krummholz     0.9452    0.9824    0.9635      2160
+
+         accuracy                         0.8828     15120
+        macro avg     0.8803    0.8828    0.8810     15120
+     weighted avg     0.8803    0.8828    0.8810     15120
